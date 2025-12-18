@@ -108,10 +108,6 @@ The dataset consists of passenger-level information split into training and test
 
 ```md
 <img width="1426" height="742" alt="1" src="https://github.com/user-attachments/assets/e088081a-a5fe-4d7c-b1d7-9ccb4e2a73d1" />
-<img width="1050" height="770" alt="1 1" src="https://github.com/user-attachments/assets/d5cafa5e-24ac-4889-a34e-f5310f158476" />
-<img width="916" height="768" alt="1 2" src="https://github.com/user-attachments/assets/c100812a-a7a6-49d8-b9aa-cbf8d0824a04" />
-<img width="1460" height="408" alt="1 3" src="https://github.com/user-attachments/assets/2ab92ac8-1f03-4137-a2a3-6a4dbb5ea14d" />
-<img width="929" height="320" alt="1 4" src="https://github.com/user-attachments/assets/a1b2cef4-9804-4309-849f-138f78523eae" />
 
 ```
 
