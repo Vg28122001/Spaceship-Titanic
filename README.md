@@ -106,12 +106,7 @@ The dataset consists of passenger-level information split into training and test
 * EDA visualizations
 * Feature importance
 
-```md
-<img width="1426" height="742" alt="1" src="https://github.com/user-attachments/assets/e088081a-a5fe-4d7c-b1d7-9ccb4e2a73d1" />
-
-```
-
----
+  <img width="1426" height="742" alt="1" src="https://github.com/user-attachments/assets/20d7478d-2838-442e-a7d1-91866bc6f51b" />
 
 ---
 
