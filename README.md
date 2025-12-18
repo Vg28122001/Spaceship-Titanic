@@ -107,6 +107,9 @@ The dataset consists of passenger-level information split into training and test
 * Feature importance
 
   <img width="1426" height="742" alt="1" src="https://github.com/user-attachments/assets/20d7478d-2838-442e-a7d1-91866bc6f51b" />
+  <img width="1050" height="770" alt="1 1" src="https://github.com/user-attachments/assets/fb3f9cc8-7097-45c4-825e-36d555f09bde" />
+  <img width="916" height="768" alt="1 2" src="https://github.com/user-attachments/assets/6e117c4f-04b2-4165-9451-7fad848c17ac" />
+
 
 ---
 
